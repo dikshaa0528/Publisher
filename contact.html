@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ABHIJYOT INTERNATIONAL JOURNAL</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <style>
+       
+        @keyframes fadeInSlideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInSlideUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-hero-title {
+            animation: fadeInSlideDown 1s ease-out forwards;
+        }
+        .animate-hero-subtitle {
+            animation: fadeInSlideUp 1.2s ease-out forwards;
+        }
+        
+        
+        .notification {
+            transition: opacity 0.5s, transform 0.5s;
+        }
+
+        
+        .no-select { 
+            -webkit-user-select: none; 
+            -moz-user-select: none; 
+            -ms-user-select: none; 
+            user-select: none; 
+        }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <div class="relative w-full font-sans">
+
+        <div class="relative w-full h-[320px] flex items-center justify-center text-center">
+            <video
+                class="absolute top-0 left-0 w-full h-full object-cover z-0"
+                src="/v1.mp4"
+                autoplay
+                loop
+                muted
+                playsinline
+            ></video>
+            <div class="absolute inset-0 bg-black/60 z-10"></div>
+            <div class="relative z-20 text-white p-6 backdrop-blur-sm bg-black/40 rounded-xl border border-white/30 shadow-2xl">
+                <img
+                    src="/w2.jpeg"
+                    alt="Journal Logo"
+                    class="mx-auto mb-4 w-24 h-24 object-contain rounded-full border-4 border-white shadow-xl"
+                    onerror="this.onerror=null;this.src='https://placehold.co/96x96/457b9d/ffffff?text=Logo';"
+                />
+                <h1 class="text-3xl md:text-4xl font-extrabold mb-2 tracking-wider text-[#FFD700]">
+                    ABHIJYOT INTERNATIONAL JOURNAL
+                </h1>
+                <div class="mt-4 text-xs md:text-base font-medium opacity-80">
+                    <span class="mr-4 md:mr-6 p-1 border-r border-white/50">YEAR: 2025</span>
+                    <span>ISSN: XXXX-XXXX</span>
+                </div>
+            </div>
+        </div>
+
+        <header class="w-full bg-[#1d3557] shadow-2xl sticky top-0 z-50">
+            <div class="container mx-auto flex items-center justify-between py-3 px-6 md:px-10 gap-6">
+
+                <nav id="main-nav" class="hidden md:flex items-center gap-4 md:gap-6 flex-wrap">
+                    <a href="/admin" class="no-select">
+                        <button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#373757] hover:bg-[#2a2a44] text-white">
+                        DASHBOARD
+                        </button>
+                    </a>
+                    <a href="/current-issue" class="no-select">
+                        <button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#FFD700] text-black hover:bg-[#E6B800]">
+                        CURRENT ISSUE
+                        </button>
+                    </a>
+                    <div class="relative dropdown-item">
+                        <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+                            About
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+                            <ul class="flex flex-col p-2">
+                                <li><a href="/about-journal" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">About Journal</a></li>
+                                <li><a href="/why-journal" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Why Journal</a></li>
+                                <li><a href="/mission-vision" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Mission & Vision</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="relative dropdown-item">
+                        <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+                            Committee
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+                             <ul class="flex flex-col p-2">
+                                <li><a href="/editorial-board" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Editorial-Board</a></li>
+                                <li><a href="/advisory-board" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Advisory-Board</a></li>
+                                <li><a href="/reviewer-board" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Reviewer-Board</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="relative dropdown-item">
+                        <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+                            Archives
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+                            <ul class="flex flex-col p-2">
+                                <li><a href="/current-issue" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Current Issue</a></li>
+                                <li><a href="/past-issue" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Past Issue</a></li>
+                                <li><a href="/special-issue" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Special Issue</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="relative dropdown-item">
+                        <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+                            For Authors
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+                             <ul class="flex flex-col p-2">
+                                <li><a href="/publication-ethics" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Publication Ethics</a></li>
+                                <li><a href="/peer-review-and-plagiarism" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Peer review & Plagiarism</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="relative dropdown-item">
+                        <button type="button" class="cursor-pointer font-medium text-white px-3 py-2 rounded-lg hover:bg-white/20 flex items-center gap-1 transition-colors dropdown-toggle">
+                            Policies
+                            <svg class="w-4 h-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                        </button>
+                        <div class="absolute top-full left-0 mt-2 w-56 bg-white text-gray-800 border border-gray-200 rounded-lg shadow-lg z-50 transition-all duration-200 opacity-0 invisible -translate-y-2 dropdown-menu">
+                            <ul class="flex flex-col p-2">
+                                <li><a href="/publication-charges" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Publication Charges</a></li>
+                                <li><a href="/content-policy" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Content Policy</a></li>
+                                <li><a href="/privacy-policy" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Privacy Policy</a></li>
+                                <li><a href="/submit-manuscript" class="block px-3 py-2 rounded-md hover:bg-gray-100 text-sm transition-colors">Submit Manuscript</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 ml-2">
+                        <a href="/contact"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">CONTACT US</button></a>
+                        <a href="/login"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">LOGIN</button></a>
+                        <a href="/signup"><button class="px-4 py-2 font-semibold rounded-lg transition-colors duration-200 shadow-md bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">SIGNUP</button></a>
+                    </div>
+                </nav>
+
+                <div class="flex items-center gap-4">
+                    <div class="hidden md:block">
+                        <div class="flex items-center bg-white rounded-xl shadow-md overflow-hidden ring-1 ring-[#457b9d]/50 -mt-20">
+                            <input type="text" placeholder="Search journal..." class="px-3 py-1.5 text-gray-800 text-sm focus:outline-none w-36 lg:w-56 bg-transparent" />
+                            <button class="bg-[#457b9d] h-full p-2 text-white hover:bg-[#1d3557] transition-colors" aria-label="Search">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <a href="/profile">
+                        <div class="w-10 h-10 rounded-full bg-[#FFD700] text-[#1d3557] flex items-center justify-center shadow-md hover:bg-[#E6B800] transition-colors cursor-pointer -mt-20">
+                            <i class="fa-solid fa-user text-lg"></i>
+                        </div>
+                    </a>
+                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded text-white hover:bg-white/20 transition-colors">
+                        <i id="mobile-menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="hidden md:hidden bg-[#1d3557] text-white shadow-inner">
+                <div class="px-4 pt-4 pb-6 space-y-3">
+                    <a href="/admin" class="block"><button class="w-full text-left px-3 py-2 font-semibold rounded-lg bg-[#373757] hover:bg-[#2a2a44]">DASHBOARD</button></a>
+                    <a href="/current-issue" class="block"><button class="w-full text-left px-3 py-2 font-semibold rounded-lg bg-[#FFD700] hover:bg-[#E6B800] text-black">CURRENT ISSUE</button></a>
+                    
+                    <div class="mobile-collapsible">
+                        <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">About <i class="fa-solid fa-chevron-down text-xs"></i></button>
+                        <div class="pl-3 mt-2 hidden mobile-submenu space-y-1">
+                            <a href="/about-journal" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">About Journal</a>
+                            <a href="/why-journal" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Why Journal</a>
+                            <a href="/mission-vision" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Mission & Vision</a>
+                        </div>
+                    </div>
+                    <div class="mobile-collapsible">
+                        <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">Committee <i class="fa-solid fa-chevron-down text-xs"></i></button>
+                        <div class="pl-3 mt-2 hidden mobile-submenu space-y-1">
+                            <a href="/editorial-board" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Editorial-Board</a>
+                            <a href="/advisory-board" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Advisory-Board</a>
+                            <a href="/reviewer-board" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Reviewer-Board</a>
+                        </div>
+                    </div>
+                    <div class="mobile-collapsible">
+                        <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">Archives <i class="fa-solid fa-chevron-down text-xs"></i></button>
+                        <div class="pl-3 mt-2 hidden mobile-submenu space-y-1">
+                            <a href="/current-issue" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Current Issue</a>
+                            <a href="/past-issue" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Past Issue</a>
+                            <a href="/special-issue" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Special Issue</a>
+                        </div>
+                    </div>
+                    <div class="mobile-collapsible">
+                        <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">For Authors <i class="fa-solid fa-chevron-down text-xs"></i></button>
+                        <div class="pl-3 mt-2 hidden mobile-submenu space-y-1">
+                            <a href="/publication-ethics" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Publication Ethics</a>
+                            <a href="/peer-review-and-plagiarism" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Peer review & Plagiarism</a>
+                        </div>
+                    </div>
+                    <div class="mobile-collapsible">
+                        <button class="w-full text-left px-3 py-2 flex items-center justify-between font-medium rounded-lg hover:bg-white/10">Policies <i class="fa-solid fa-chevron-down text-xs"></i></button>
+                        <div class="pl-3 mt-2 hidden mobile-submenu space-y-1">
+                            <a href="/publication-charges" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Publication Charges</a>
+                            <a href="/content-policy" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Content Policy</a>
+                            <a href="/privacy-policy" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Privacy Policy</a>
+                            <a href="/submit-manuscript" class="block px-3 py-2 rounded-md hover:bg-white/10 text-sm">Submit Manuscript</a>
+                        </div>
+                    </div>
+                    <div class="pt-2 flex gap-2">
+                        <a href="/contact" class="flex-1"><button class="w-full px-3 py-2 font-semibold rounded-lg bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">CONTACT US</button></a>
+                        <a href="/login" class="flex-1"><button class="w-full px-3 py-2 font-semibold rounded-lg bg-[#f1faee] text-[#1d3557] hover:bg-[#e0f7f4]">LOGIN</button></a>
+                    </div>
+                </div>
+            </div>
+        </header>
+    </div>
+    <section class="relative text-center py-24 bg-gradient-to-r from-[#4a4a6a] to-[#373757] text-white">
+        <h1 class="text-4xl md:text-6xl font-medium mb-4 animate-hero-title">
+            Contact ABHIJYOT INTERNATIONAL JOURNAL
+        </h1>
+        <p class="text-lg md:text-2xl max-w-2xl mx-auto animate-hero-subtitle">
+            We’re here to assist you. Fill out the form below or reach us directly through our contact details.
+        </p>
+    </section>
+    <section class="py-12 px-6">
+        <div id="image-carousel-container" class="max-w-6xl mx-auto relative rounded-2xl overflow-hidden shadow-lg h-80 sm:h-96">
+            </div>
+    </section>
+    <section class="max-w-4xl mx-auto py-12 px-6">
+        <div class="bg-white rounded-2xl shadow-xl p-8 md:p-10">
+            <h2 class="text-3xl font-semibold text-[#373757] mb-6 text-center">
+                Get in Touch
+            </h2>
+            <form id="contact-form" class="grid gap-6">
+                <input type="text" placeholder="Your Name" name="name" required class="w-full bg-gray-50 p-3 rounded-md border border-gray-200 focus:ring-2 focus:ring-[#373757] focus:outline-none transition" />
+                <input type="email" placeholder="Your Email" name="email" required class="w-full bg-gray-50 p-3 rounded-md border border-gray-200 focus:ring-2 focus:ring-[#373757] focus:outline-none transition" />
+                <input type="text" placeholder="Subject" name="subject" required class="w-full bg-gray-50 p-3 rounded-md border border-gray-200 focus:ring-2 focus:ring-[#373757] focus:outline-none transition" />
+                <textarea placeholder="Your Message" name="message" required rows="5" class="w-full bg-gray-50 p-3 rounded-md border border-gray-200 focus:ring-2 focus:ring-[#373757] focus:outline-none transition"></textarea>
+                <button type="submit" class="w-full bg-[#373757] text-white py-3 rounded-md font-semibold hover:bg-[#2c2c50] transition-colors">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+    <div id="notification" class="notification fixed top-5 right-5 bg-green-500 text-white py-3 px-5 rounded-lg shadow-lg opacity-0 transform translate-y-10 z-50">
+      Thank you for your message! We'll get back to you soon.
+    </div>
+
+
+    <section class="max-w-4xl mx-auto py-12 px-6">
+        <h3 class="text-2xl font-semibold text-[#373757] mb-8 text-center">
+            Our Contact Information
+        </h3>
+        <div class="grid md:grid-cols-3 gap-8 text-center text-gray-700">
+            <div>
+                <h4 class="font-semibold text-lg text-gray-800 mb-2">📍 Address</h4>
+                <p>456 Academic Avenue, Delhi, India</p>
+            </div>
+            <div>
+                <h4 class="font-semibold text-lg text-gray-800 mb-2">📞 Phone</h4>
+                <p>+91 98765 43210</p>
+            </div>
+            <div>
+                <h4 class="font-semibold text-lg text-gray-800 mb-2">✉️ Email</h4>
+                <p>info@abhijyot-international.com</p>
+            </div>
+        </div>
+    </section>
+    <section class="max-w-7xl mx-auto py-12 px-6">
+        <h3 class="text-2xl font-semibold text-[#373757] mb-6 text-center">
+            Find Us Here
+        </h3>
+        <div class="w-full h-96 rounded-2xl overflow-hidden shadow-lg border">
+            <iframe 
+                title="Our Location" 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d224346.5052994432!2d77.04289397985474!3d28.52725273934369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1668602698943!5m2!1sen!2sin" 
+                width="100%" 
+                height="100%" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy">
+            </iframe>
+        </div>
+    </section>
+    <section class="py-16 px-6 bg-[#373757] text-white text-center">
+        <h2 class="text-3xl md:text-4xl font-semibold mb-4">
+            Submit Your Research
+        </h2>
+        <p class="max-w-2xl mx-auto text-lg mb-6">
+            Share your research with us and reach a global academic audience.
+        </p>
+        <button class="bg-white text-[#373757] hover:bg-gray-100 font-bold px-8 py-3 rounded-md transition-colors">
+            Submit Paper
+        </button>
+    </section>
+    <section class="py-16 px-6 bg-gradient-to-r from-[#4a4a6a] to-[#2c2c50] text-white text-center">
+        <h2 class="text-3xl md:text-4xl font-semibold mb-4">
+             Thanks for Visiting Us!
+        </h2>
+        <p class="max-w-2xl mx-auto text-lg">
+            We appreciate your interest in our journal. Your success is our top priority.
+        </p>
+    </section>
+    <script>
+        
+        document.addEventListener('DOMContentLoaded', function () {
+
+           
+            function setupNavigation() {
+                const mobileMenuButton = document.getElementById('mobile-menu-btn');
+                const mobileMenu = document.getElementById('mobile-menu');
+                const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+                const desktopDropdowns = document.querySelectorAll('.dropdown-item');
+                const mobileCollapsibles = document.querySelectorAll('.mobile-collapsible > button');
+
+                // Toggle mobile menu
+                mobileMenuButton.addEventListener('click', () => {
+                    const isExpanded = mobileMenuButton.getAttribute('aria-expanded') === 'true';
+                    mobileMenuButton.setAttribute('aria-expanded', !isExpanded);
+                    mobileMenu.classList.toggle('hidden');
+                    mobileMenuIcon.classList.toggle('fa-bars');
+                    mobileMenuIcon.classList.toggle('fa-xmark');
+                });
+
+                // Handle desktop dropdowns on hover
+                desktopDropdowns.forEach(item => {
+                    const menu = item.querySelector('.dropdown-menu');
+                    const svg = item.querySelector('svg');
+                    
+                    item.addEventListener('mouseenter', () => {
+                        if (window.innerWidth >= 768) { // Only on desktop
+                           menu.classList.remove('opacity-0', 'invisible', '-translate-y-2');
+                           svg?.classList.add('rotate-180');
+                        }
+                    });
+                    item.addEventListener('mouseleave', () => {
+                       if (window.innerWidth >= 768) { // Only on desktop
+                           menu.classList.add('opacity-0', 'invisible', '-translate-y-2');
+                           svg?.classList.remove('rotate-180');
+                       }
+                    });
+                });
+                
+                // Handle mobile collapsible submenus on click
+                mobileCollapsibles.forEach(button => {
+                    button.addEventListener('click', () => {
+                        const submenu = button.nextElementSibling;
+                        const icon = button.querySelector('i');
+                        submenu.classList.toggle('hidden');
+                        icon.classList.toggle('rotate-180');
+                    });
+                });
+            }
+
+            
+            function setupCarousel() {
+                const carouselContainer = document.getElementById('image-carousel-container');
+                if (!carouselContainer) return;
+
+                const images = [
+                    'https://placehold.co/1600x900/373757/FFFFFF?text=Academic+Excellence',
+                    'https://placehold.co/1600x900/4a4a6a/FFFFFF?text=Global+Research',
+                    'https://placehold.co/1600x900/2c2c50/FFFFFF?text=Innovative+Studies',
+                    'https://placehold.co/1600x900/1E293B/FFFFFF?text=Education+Today',
+                    'https://placehold.co/1600x900/64748B/FFFFFF?text=Future+of+Learning'
+                ];
+                let currentImageIndex = 0;
+                
+                // Create and append image elements
+                images.forEach((url, index) => {
+                    const img = document.createElement('img');
+                    img.src = url;
+                    img.alt = 'Carousel image of academic topics';
+                    img.className = `absolute top-0 left-0 w-full h-full object-cover rounded-2xl transition-opacity duration-1000 ease-in-out ${index === 0 ? 'opacity-100' : 'opacity-0'}`;
+                    carouselContainer.appendChild(img);
+                });
+                
+                const imageElements = carouselContainer.querySelectorAll('img');
+
+                if (imageElements.length > 1) {
+                    setInterval(() => {
+                        imageElements[currentImageIndex].classList.remove('opacity-100');
+                        
+                        currentImageIndex = (currentImageIndex + 1) % images.length;
+                        
+                        imageElements[currentImageIndex].classList.add('opacity-100');
+                    }, 4000);
+                }
+            }
+
+            
+            function setupContactForm() {
+                const form = document.getElementById('contact-form');
+                const notification = document.getElementById('notification');
+                if (!form || !notification) return;
+
+                form.addEventListener('submit', function (e) {
+                    e.preventDefault(); 
+                    
+                    // Show notification
+                    notification.classList.remove('opacity-0', 'translate-y-10');
+                    notification.classList.add('opacity-100', 'translate-y-0');
+
+                    // Hide notification after 3 seconds
+                    setTimeout(() => {
+                        notification.classList.remove('opacity-100', 'translate-y-0');
+                        notification.classList.add('opacity-0', 'translate-y-10');
+                    }, 3000);
+
+                    // Reset the form fields
+                    form.reset();
+                });
+            }
+
+            // Initialize all functionalities
+            setupNavigation();
+            setupCarousel();
+            setupContactForm();
+        });
+    </script>
+</body>
+</html>

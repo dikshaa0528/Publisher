@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ABHIJYOT INTERNATIONAL JOURNAL</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-SzlrxWriC3X0r4y9Q4a2b8k1uYQ6v7bJ6b2Q1fOqf0b7Q6n2Qb1/6Z6s8k2qG1oX9a9y1u8QkX1ZtYd3z7x0ag=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <style>
+      /* Slide-in animations for hero text */
+      @keyframes fadeInSlideDown {
+          from { opacity: 0; transform: translateY(-30px); }
+          to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeInSlideUp {
+          from { opacity: 0; transform: translateY(30px); }
+          to { opacity: 1; transform: translateY(0); }
+      }
+      .animate-fade-in-down {
+          animation: fadeInSlideDown 1s ease-out forwards;
+      }
+      .animate-fade-in-up {
+          animation: fadeInSlideUp 1.2s ease-out forwards;
+      }
+
+      /* Hover effect for cards */
+      .feature-card, .trust-card, .testimonial-card {
+          transition: transform 0.3s ease-in-out;
+      }
+      .feature-card:hover, .trust-card:hover, .testimonial-card:hover {
+          transform: scale(1.03);
+      }
+
+    
+      .extra-content {
+          max-height: 0;
+          overflow: hidden;
+          transition: max-height 0.5s ease-in-out, margin-top 0.5s ease-in-out;
+          margin-top: 0;
+      }
+      .extra-content.show {
+          max-height: 200px; 
+          margin-top: 0.5rem; 
+      }
+      
+      /* Utility class to prevent text selection on buttons */
+      .no-select { 
+          -webkit-user-select: none; 
+          -moz-user-select: none; 
+          -ms-user-select: none; 
+          user-select: none; 
+      }
+  </style>
+</head>
+<body class="antialiased font-sans">
+
+  <header class="relative w-full">
+
+    <div class="relative h-[320px] w-full flex items-center justify-center text-center">
+      <video
+        class="absolute top-0 left-0 z-0 h-full w-full object-cover"
+        src="/v1.mp4"
+        autoplay
+        loop
+        muted
+        playsinline
+      ></video>
+      <div class="absolute inset-0 z-10 bg-black/60"></div>
+      <div class="relative z-20 rounded-xl border border-white/30 bg-black/40 p-6 text-white shadow-2xl backdrop-blur-sm">
+        <img
+          src="/w2.jpeg"
+          alt="Journal Logo"
+          class="mx-auto mb-4 h-24 w-24 rounded-full border-4 border-white object-contain shadow-xl"
+          onerror="this.onerror=null;this.src='https://placehold.co/96x96/457b9d/ffffff?text=Logo';"
+        />
+        <h1 class="text-3xl font-extrabold tracking-wider text-[#FFD700] md:text-4xl">
+          ABHIJYOT INTERNATIONAL JOURNAL
+        </h1>
+        <div class="mt-4 font-medium opacity-80 md:text-base text-xs">
+          <span class="border-r border-white/50 p-1 md:mr-6 mr-4">YEAR: 2025</span>
+          <span>ISSN: XXXX-XXXX</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="sticky top-0 z-50 w-full bg-[#1d3557] shadow-2xl">
+      <div class="container mx-auto flex items-center justify-between gap-6 px-6 py-3 md:px-10">
+
+        <div id="main-nav" class="hidden md:flex items-center gap-4 md:gap-6 flex-wrap">
+          <a href="/admin" class="no-select">
+            <button class="rounded-lg bg-[#373757] px-4 py-2 font-semibold text-white shadow-md transition-colors duration-200 hover:bg-[#2a2a44]">
+              DASHBOARD
+            </button>
+          </a>
+          <a href="/current-issue" class="no-select">
+            <button class="rounded-lg bg-[#FFD700] px-4 py-2 font-semibold text-black shadow-md transition-colors duration-200 hover:bg-[#E6B800]">
+              CURRENT ISSUE
+            </button>
+          </a>
+          
+          <div class="dropdown-item relative flex items-center">
+            <button type="button" class="dropdown-toggle flex cursor-pointer items-center gap-1 rounded-lg px-3 py-2 font-medium text-white transition-colors hover:bg-white/20">
+              About
+              <svg class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="dropdown-menu invisible absolute left-0 top-full z-50 mt-2 w-56 -translate-y-2 rounded-lg border border-gray-200 bg-white text-gray-800 opacity-0 shadow-lg transition-all duration-200">
+              <ul class="flex flex-col p-2">
+                <li><a href="/about-journal" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">About Journal</a></li>
+                <li><a href="/why-journal" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Why Journal</a></li>
+                <li><a href="/mission-vision" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Mission & Vision</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="dropdown-item relative flex items-center">
+            <button type="button" class="dropdown-toggle flex cursor-pointer items-center gap-1 rounded-lg px-3 py-2 font-medium text-white transition-colors hover:bg-white/20">
+              Committee
+              <svg class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="dropdown-menu invisible absolute left-0 top-full z-50 mt-2 w-56 -translate-y-2 rounded-lg border border-gray-200 bg-white text-gray-800 opacity-0 shadow-lg transition-all duration-200">
+              <ul class="flex flex-col p-2">
+                  <li><a href="/editorial-board" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Editorial-Board</a></li>
+                  <li><a href="/advisory-board" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Advisory-Board</a></li>
+                  <li><a href="/reviewer-board" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Reviewer-Board</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="dropdown-item relative flex items-center">
+            <button type="button" class="dropdown-toggle flex cursor-pointer items-center gap-1 rounded-lg px-3 py-2 font-medium text-white transition-colors hover:bg-white/20">
+              Archives
+              <svg class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="dropdown-menu invisible absolute left-0 top-full z-50 mt-2 w-56 -translate-y-2 rounded-lg border border-gray-200 bg-white text-gray-800 opacity-0 shadow-lg transition-all duration-200">
+              <ul class="flex flex-col p-2">
+                  <li><a href="/current-issue" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Current Issue</a></li>
+                  <li><a href="/past-issue" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Past Issue</a></li>
+                  <li><a href="/special-issue" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Special Issue</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="dropdown-item relative flex items-center">
+            <button type="button" class="dropdown-toggle flex cursor-pointer items-center gap-1 rounded-lg px-3 py-2 font-medium text-white transition-colors hover:bg-white/20">
+              For Authors
+              <svg class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="dropdown-menu invisible absolute left-0 top-full z-50 mt-2 w-56 -translate-y-2 rounded-lg border border-gray-200 bg-white text-gray-800 opacity-0 shadow-lg transition-all duration-200">
+              <ul class="flex flex-col p-2">
+                  <li><a href="/publication-ethics" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Publication Ethics</a></li>
+                  <li><a href="/peer-review-and-plagiarism" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Peer review &amp; Plagiarism</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="dropdown-item relative flex items-center">
+            <button type="button" class="dropdown-toggle flex cursor-pointer items-center gap-1 rounded-lg px-3 py-2 font-medium text-white transition-colors hover:bg-white/20">
+              Policies
+              <svg class="h-4 w-4 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </button>
+            <div class="dropdown-menu invisible absolute left-0 top-full z-50 mt-2 w-56 -translate-y-2 rounded-lg border border-gray-200 bg-white text-gray-800 opacity-0 shadow-lg transition-all duration-200">
+              <ul class="flex flex-col p-2">
+                  <li><a href="/publication-charges" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Publication Charges</a></li>
+                  <li><a href="/content-policy" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Content Policy</a></li>
+                  <li><a href="/privacy-policy" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Privacy Policy</a></li>
+                  <li><a href="/submit-manuscript" class="block rounded-md px-3 py-2 text-sm transition-colors hover:bg-gray-100">Submit Manuscript</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-1 items-center justify-end gap-4 md:flex-initial">
+          <div class="hidden md:block">
+            <div class="flex items-center overflow-hidden rounded-xl bg-white shadow-md ring-1 ring-[#457b9d]/50">
+              <input type="text" placeholder="Search journal..." class="w-36 bg-transparent px-3 py-1.5 text-sm text-gray-800 focus:outline-none lg:w-56" />
+              <button class="h-full bg-[#457b9d] p-2 text-white transition-colors hover:bg-[#1d3557]" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <a href="/profile" class="hidden md:flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-[#FFD700] text-[#1d3557] shadow-md transition-colors hover:bg-[#E6B800]">
+            <i class="fa-solid fa-user text-[1.05rem]"></i>
+          </a>
+          <button id="mobile-menu-btn" class="rounded p-2 text-white transition-colors hover:bg-white/20 md:hidden">
+            <i id="mobile-menu-icon" class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-menu" class="hidden bg-[#1d3557] text-white shadow-inner md:hidden">
+        <div class="space-y-3 px-4 pt-4 pb-6">
+          <a href="/admin" class="block"><button class="w-full rounded-lg bg-[#373757] px-3 py-2 text-left font-semibold text-white hover:bg-[#2a2a44]">DASHBOARD</button></a>
+          <a href="/current-issue" class="block"><button class="w-full rounded-lg bg-[#FFD700] px-3 py-2 text-left font-semibold text-black hover:bg-[#E6B800]">CURRENT ISSUE</button></a>
+          
+          <div class="mobile-collapsible">
+            <button class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left font-medium hover:bg-white/10">About <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="mobile-submenu mt-2 hidden pl-3">
+              <a href="/about-journal" class="block rounded-md px-3 py-2 text-sm hover:bg-gray-100/10">About Journal</a>
+              <a href="/why-journal" class="block rounded-md px-3 py-2 text-sm hover:bg-gray-100/10">Why Journal</a>
+              <a href="/mission-vision" class="block rounded-md px-3 py-2 text-sm hover:bg-gray-100/10">Mission &amp; Vision</a>
+            </div>
+          </div>
+          <div class="mobile-collapsible">
+            <button class="flex w-full items-center justify-between rounded-lg px-3 py-2 text-left font-medium hover:bg-white/10">Committee <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="mobile-submenu mt-2 hidden pl-3">
+              <a href="/editorial-board" class="block rounded-md px-3 py-2 text-sm hover:bg-gray-100/10">Editorial-Board</a>
+              <a href="/advisory-board" class="block rounded-md px-3 py-2 text-sm hover:bg-gray-100/10">Advisory-Board</a>
+              <a href="/reviewer-board" class="block rounded-md px-3 py-2 text-sm hover:bg-gray-100/10">Reviewer-Board</a>
+            </div>
+          </div>
+          <div class="flex gap-2 pt-2">
+            <a href="/contact" class="flex-1"><button class="w-full rounded-lg bg-[#f1faee] px-3 py-2 font-semibold text-[#1d3557] hover:bg-[#e0f7f4]">CONTACT US</button></a>
+            <a href="/login" class="flex-1"><button class="w-full rounded-lg bg-[#f1faee] px-3 py-2 font-semibold text-[#1d3557] hover:bg-[#e0f7f4]">LOGIN</button></a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section 
+        class="relative flex h-[80vh] w-full flex-col items-center justify-center overflow-hidden bg-cover bg-center bg-no-repeat"
+        style="background-image: url('https://placehold.co/1920x1080/373757/FFFFFF?text=Research+Collaboration');">
+        <div class="absolute inset-0 bg-black/40"></div>
+        <h1 class="animate-fade-in-down relative text-center text-4xl font-bold text-white drop-shadow-2xl md:text-6xl">
+            Why Choose Our Journal 📚
+        </h1>
+        <p class="animate-fade-in-up relative mt-4 max-w-3xl text-center text-lg text-white drop-shadow-lg md:text-2xl">
+            Discover the benefits of publishing with us. Reach a global audience, gain recognition, and contribute to advancing knowledge.
+        </p>
+    </section>
+
+    <section class="bg-gray-50 py-24 px-6 md:px-20">
+        <div class="grid gap-12 md:grid-cols-2">
+            <div class="feature-card flex flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-lg">
+                <div class="relative h-64 w-full">
+                    <img src="https://placehold.co/800x600/4a4a6a/FFFFFF?text=Global+Reach" alt="Global Reach" class="h-full w-full object-cover">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+                </div>
+                <div class="flex flex-grow flex-col p-8">
+                    <h3 class="text-xl font-semibold text-[#373757]">Impact Across Borders</h3>
+                    <h2 class="mt-2 text-3xl font-bold text-gray-800">Global Reach</h2>
+                    <p class="mt-3 text-gray-700">Publishing with our journal ensures your research reaches a global audience, increasing visibility and academic impact.</p>
+                    <p class="extra-content text-gray-600">Indexed in major databases, your work is discoverable by scholars worldwide, amplifying influence.</p>
+                    <div class="mt-auto flex flex-wrap gap-3 pt-4">
+                        <button class="view-more-btn rounded-full bg-gray-200 px-5 py-2 text-gray-800 transition hover:bg-gray-300">View More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-card flex flex-col overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-lg">
+                <div class="relative h-64 w-full">
+                    <img src="https://placehold.co/800x600/4a4a6a/FFFFFF?text=Open+Access" alt="Open Access" class="h-full w-full object-cover">
+                </div>
+                <div class="flex flex-grow flex-col p-8">
+                    <h3 class="text-xl font-semibold text-[#373757]">Research for Everyone</h3>
+                    <h2 class="mt-2 text-3xl font-bold text-gray-800">Open Access</h2>
+                    <p class="mt-3 text-gray-700">We provide open-access publishing, making your research freely available and accelerating knowledge dissemination.</p>
+                    <p class="extra-content text-gray-600">Open access guarantees faster impact, broader readership, and increased collaboration opportunities.</p>
+                    <div class="mt-auto flex flex-wrap gap-3 pt-4">
+                        <button class="view-more-btn rounded-full bg-gray-200 px-5 py-2 text-gray-800 transition hover:bg-gray-300">View More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#373757] py-24 px-6 text-center text-white md:px-20">
+        <h2 class="mb-16 text-3xl font-bold md:text-4xl">Why Authors Trust Us?</h2>
+        <div class="mx-auto grid max-w-6xl gap-12 sm:grid-cols-3">
+            <div class="trust-card flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-8 backdrop-blur-sm">
+                <i class="fa-solid fa-globe text-4xl"></i>
+                <p class="mt-4 text-lg font-semibold">Global Exposure</p>
+                <span class="text-sm text-gray-300">Reach international readers & scholars</span>
+            </div>
+            <div class="trust-card flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-8 backdrop-blur-sm">
+                <i class="fa-solid fa-clock-rotate-left text-4xl"></i>
+                <p class="mt-4 text-lg font-semibold">Fast Review</p>
+                <span class="text-sm text-gray-300">Rapid and fair peer-review process</span>
+            </div>
+            <div class="trust-card flex flex-col items-center rounded-2xl border border-white/20 bg-white/10 p-8 backdrop-blur-sm">
+                <i class="fa-solid fa-shield-halved text-4xl"></i>
+                <p class="mt-4 text-lg font-semibold">Integrity</p>
+                <span class="text-sm text-gray-300">Ethical and transparent publishing</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-50 py-24 px-6 text-center md:px-20">
+        <h2 class="mb-16 text-3xl font-bold text-gray-800 md:text-4xl">What Our Authors Say</h2>
+        <div class="mx-auto grid max-w-6xl gap-12 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="testimonial-card rounded-2xl border border-gray-200 bg-white p-8 shadow-lg">
+                <i class="fa-solid fa-star mx-auto mb-4 text-3xl text-yellow-400"></i>
+                <p class="italic text-gray-700">“Publishing with this journal helped my research reach a global audience. Very professional and supportive!”</p>
+                <h3 class="mt-4 font-semibold text-gray-900">Dr. Anjali Sharma</h3>
+            </div>
+            <div class="testimonial-card rounded-2xl border border-gray-200 bg-white p-8 shadow-lg">
+                <i class="fa-solid fa-star mx-auto mb-4 text-3xl text-yellow-400"></i>
+                <p class="italic text-gray-700">“The peer-review process was quick, fair, and transparent. Highly recommended for all researchers.”</p>
+                <h3 class="mt-4 font-semibold text-gray-900">Prof. Rohit Verma</h3>
+            </div>
+            <div class="testimonial-card rounded-2xl border border-gray-200 bg-white p-8 shadow-lg">
+                <i class="fa-solid fa-star mx-auto mb-4 text-3xl text-yellow-400"></i>
+                <p class="italic text-gray-700">“Open-access model increased visibility and citations for my work. Excellent editorial support!”</p>
+                <h3 class="mt-4 font-semibold text-gray-900">Dr. Priya Nair</h3>
+            </div>
+        </div>
+    </section>
+  </main>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+      
+      function initNavbar() {
+        const desktopDropdownItems = document.querySelectorAll('.dropdown-item');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenuIcon = document.getElementById('mobile-menu-icon');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileCollapsibleButtons = document.querySelectorAll('.mobile-collapsible > button');
+
+        // --- Desktop Dropdown Hover Logic ---
+        desktopDropdownItems.forEach(item => {
+          const menu = item.querySelector('.dropdown-menu');
+          const arrow = item.querySelector('svg');
+          
+          item.addEventListener('mouseenter', () => {
+            if (window.innerWidth < 768) return;
+            arrow?.classList.add('rotate-180');
+            menu?.classList.remove('invisible', 'opacity-0', '-translate-y-2');
+          });
+
+          item.addEventListener('mouseleave', () => {
+            if (window.innerWidth < 768) return;
+            arrow?.classList.remove('rotate-180');
+            menu?.classList.add('invisible', 'opacity-0', '-translate-y-2');
+          });
+        });
+
+        // --- Mobile Menu Toggle Logic ---
+        mobileMenuBtn.addEventListener('click', () => {
+          const isMenuOpen = mobileMenu.classList.toggle('hidden');
+          mobileMenuIcon.classList.toggle('fa-bars', isMenuOpen);
+          mobileMenuIcon.classList.toggle('fa-xmark', !isMenuOpen);
+        });
+
+        // --- Mobile Submenu Collapse Logic ---
+        mobileCollapsibleButtons.forEach(button => {
+          button.addEventListener('click', () => {
+            const submenu = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            submenu?.classList.toggle('hidden');
+            icon?.classList.toggle('rotate-180');
+          });
+        });
+
+      
+        window.addEventListener('resize', () => {
+          if (window.innerWidth >= 768) {
+            mobileMenu.classList.add('hidden');
+            mobileMenuIcon.classList.remove('fa-xmark');
+            mobileMenuIcon.classList.add('fa-bars');
+          }
+        });
+      }
+
+      function initFeatureCards() {
+        const viewMoreButtons = document.querySelectorAll('.view-more-btn');
+
+        viewMoreButtons.forEach(button => {
+          button.addEventListener('click', () => {
+            const card = button.closest('.feature-card');
+            const extraContent = card.querySelector('.extra-content');
+            
+            const isShown = extraContent.classList.toggle('show');
+            
+            button.textContent = isShown ? 'View Less' : 'View More';
+            button.classList.toggle('bg-[#373757]', isShown);
+            button.classList.toggle('text-white', isShown);
+            button.classList.toggle('bg-gray-200', !isShown);
+            button.classList.toggle('text-gray-800', !isShown);
+          });
+        });
+      }
+
+      // --- Initialize all scripts ---
+      initNavbar();
+      initFeatureCards();
+    });
+  </script>
+</body>
+</html>
